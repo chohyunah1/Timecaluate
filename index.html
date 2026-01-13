@@ -100,7 +100,7 @@ td {
 <table>
 <tr>
     <th>요일</th>
-    <th>출근 / 퇴근</th>
+    <th>시간</th>
     <th>일 근무</th>
 </tr>
 
@@ -113,11 +113,9 @@ document.write(days.map(d => `
     <td>
         <div class="time-wrap">
             <div class="time-box">
-                <div class="time-label">출근</div>
                 <input class="time-input" maxlength="5" placeholder="08:00" data-day="${d}" data-type="start">
             </div>
             <div class="time-box">
-                <div class="time-label">퇴근</div>
                 <input class="time-input" maxlength="5" placeholder="17:00" data-day="${d}" data-type="end">
             </div>
         </div>
@@ -201,3 +199,4 @@ calculate();
 </script>
 </body>
 </html>
+
